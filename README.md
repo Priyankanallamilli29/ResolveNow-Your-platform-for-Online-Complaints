@@ -186,7 +186,7 @@ Let's follow **John's** experience from the moment he lands on the website:
 
 ### Contributors
 
-  * **Team Size**: 5 members
+  * **Team Size**: 4 members
   * Roles are assigned across frontend, backend, and quality assurance.
 
 -----
